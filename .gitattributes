@@ -1,0 +1,28 @@
+# Normalize line endings to LF on all platforms (prevents Windows CRLF
+# from causing 'Permission Denied' / bad-interpreter errors on EAS Linux
+# build servers).
+* text=auto eol=lf
+
+# Explicitly mark source and config files as text with LF
+*.ts    text eol=lf
+*.tsx   text eol=lf
+*.js    text eol=lf
+*.jsx   text eol=lf
+*.json  text eol=lf
+*.md    text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.sh    text eol=lf
+*.env*  text eol=lf
+
+# Binary assets — no line-ending conversion
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.svg   text eol=lf
+*.ico   binary
+*.ttf   binary
+*.otf   binary
+*.woff  binary
+*.woff2 binary
